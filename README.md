@@ -1,44 +1,59 @@
-# Hi, I'm Akash Muttha
+# Hi, I'm Akash Muttha 👋
 
-Frontend engineer focused on React, TypeScript, JavaScript, and strong problem solving.
+I am a frontend engineer focused on building strong fundamentals in **React, TypeScript, JavaScript, and problem solving**.
 
-I am currently building a structured interview-preparation system around:
+Currently, I am building a structured interview-preparation system around frontend engineering, DSA patterns, machine coding, and portfolio-quality projects.
 
-- React and frontend engineering
-- JavaScript and TypeScript fundamentals
-- DSA pattern practice in Python
-- Frontend machine coding
-- Portfolio-quality projects
+---
 
 ## Current Focus
 
-- Strengthening DSA fundamentals through pattern-based practice
-- Building frontend projects with clean component structure
-- Practicing machine coding problems commonly asked in frontend interviews
-- Documenting my learning through consistent GitHub commits
+* Strengthening DSA fundamentals through pattern-based practice
+* Practicing frontend machine coding problems
+* Building React projects with clean component structure
+* Improving JavaScript and TypeScript fundamentals
+* Writing clear notes, READMEs, and GitHub documentation
 
-## Tech I Work With
+---
 
-- JavaScript
-- TypeScript
-- React
-- HTML
-- CSS
-- Python
+## Tech Stack
 
-## Active Repositories
+**Frontend:** JavaScript, TypeScript, React, HTML, CSS
 
-- `frontend-dsa-interview-prep` - structured DSA, frontend interview prep, notes, and machine coding practice
+**Problem Solving:** Python, DSA Patterns
+
+**Tools:** Git, GitHub, VS Code
+
+---
+
+## Active Repository
+
+### frontend-dsa-interview-prep
+
+A structured repository for:
+
+* DSA pattern practice
+* Frontend interview preparation
+* JavaScript and TypeScript notes
+* React concepts
+* Machine coding practice
+* Portfolio-ready frontend projects
+
+---
 
 ## Learning Philosophy
 
 I am optimizing for consistency, clarity, and real engineering skill.
 
-The goal is not just to solve more questions. The goal is to recognize patterns, explain tradeoffs, and build frontend systems that are understandable and maintainable.
+The goal is not just to solve more questions.
+The goal is to recognize patterns, explain tradeoffs, and build frontend systems that are understandable, maintainable, and interview-ready.
+
+---
 
 ## Next Milestones
 
-- Solve DSA problems by core pattern
-- Build frontend machine coding projects
-- Create polished React projects with clear READMEs
-- Keep improving public documentation and code quality
+* Solve DSA problems by core pattern
+* Build frontend machine coding projects
+* Create polished React projects with clean READMEs
+* Improve public documentation and code quality
+* Build a strong frontend portfolio
